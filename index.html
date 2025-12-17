@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trust me</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+        #intro {
+            text-align: center;
+            font-size: 3em;
+            cursor: pointer;
+        }
+        #intro:hover {
+            text-decoration: underline;
+        }
+        #dancer {
+            display: none;
+            width: 100vw;
+            height: 100vh;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="intro">Trust me</div>
+    
+    <div id="dancer">
+        <iframe 
+            src="https://www.youtube.com/embed/RwFsIJu94YE?autoplay=1&start=2&loop=1&playlist=RwFsIJu94YE&mute=0&controls=1&rel=0" 
+            allow="autoplay; fullscreen" 
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+    </div>
+
+    <script>
+        document.getElementById('intro').addEventListener('click', function() {
+            document.getElementById('intro').style.display = 'none';
+            document.getElementById('dancer').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
